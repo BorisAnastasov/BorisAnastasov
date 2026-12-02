@@ -1,20 +1,25 @@
-<div align="center">
-  <img src="helloWorld.gif" width="50%" alt="Hello World Animation" />
-</div>
-<div align="center">
-  <h1>👋 Hi, I'm Boris Anastasov</h1>
-</div>
-<h3 align="center">Junior Developer | Backend Enthusiast | API Developer</h3>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=borisanastasov&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
-</p>
+<table>
+  <tr>
+    <td width="45%" align="center" valign="middle">
+      <img src="helloWorld.gif" width="100%" alt="Hello World Animation" />
+    </td>
+    <td width="55%" valign="middle">
+      <h1>👋 Hi, I'm Boris Anastasov</h1>
+      <h3>Junior Developer | Backend Enthusiast | API Developer</h3>
+      <p>
+        <img src="https://komarev.com/ghpvc/?username=borisanastasov&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 🚀 About Me
+<h2 align="center">🚀 About Me</h2>
 
-I'm a junior developer with a passion for **backend development** and **API design**. I'm currently expanding my skills in modern web technologies and building scalable solutions.
+<p align="center">
+  I'm a junior developer with a passion for <strong>backend development</strong> and <strong>API design</strong>. I'm currently expanding my skills in modern web technologies and building scalable solutions.
+</p>
 
 - 🌱 Actively learning **Java** and **React**
 - 🔭 Working on **[SubTrack](https://github.com/BorisAnastasov/SubTrack)** — a subscriptions and tax obligations tracker
@@ -24,9 +29,9 @@ I'm a junior developer with a passion for **backend development** and **API desi
 
 ---
 
-## 🛠️ Tech Stack
+<h2 align="center">🛠️ Tech Stack</h2>
 
-<p>
+<p align="center">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" width="40" height="40" title="C#"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt=".NET" width="40" height="40" title=".NET"/>
   <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="SQL Server" width="40" height="40" title="SQL Server"/>
@@ -39,7 +44,7 @@ I'm a junior developer with a passion for **backend development** and **API desi
 
 ---
 
-## 📊 GitHub Statistics
+<h2 align="center">📊 GitHub Statistics</h2>
 
 <table align="center">
   <tr>
@@ -51,7 +56,7 @@ I'm a junior developer with a passion for **backend development** and **API desi
     </td>
   </tr>
   <tr>
-    <td colspan="2">
+    <td colspan="2" align="center">
       <img src="https://github-readme-streak-stats.herokuapp.com/?user=borisanastasov&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
     </td>
   </tr>
@@ -72,11 +77,13 @@ I'm a junior developer with a passion for **backend development** and **API desi
 
 ---
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake.svg" />
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake.svg" />
+    <img alt="github-snake" src="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake.svg" />
+  </picture>
+</p>
 
 <p align="center">
   <i>Happy coding! 💻</i>
