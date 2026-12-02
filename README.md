@@ -16,8 +16,8 @@
 
 I'm a junior developer with a passion for **backend development** and **API design**. I'm currently expanding my skills in modern web technologies and building scalable solutions.
 
-- 🌱 Actively learning **C#**, **.NET**, and **SQL**
-- 🔭 Working on **[Workbit](https://github.com/BorisAnastasov/Workbit)** — a productivity & collaboration platform
+- 🌱 Actively learning **Java**, **React**, and **SQL**
+- 🔭 Working on **[SubTrack](https://github.com/BorisAnastasov/SubTrack)** — a subscriptions and tax obligations tracker
 - 💡 Interested in clean code, system design, and solving real-world problems
 - 📫 **Email:** boris_ywu@abv.bg
 - 😄 **Fun fact:** I think I'm funny, but my compiler usually disagrees!
